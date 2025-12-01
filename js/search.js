@@ -40,7 +40,7 @@ class SearchPage {
      */
     async init() {
         // 等待状态管理器初始化完成
-        if (!window.StateManager) {
+        if (!window.stateManager) {
             setTimeout(() => this.init(), 100);
             return;
         }
@@ -67,7 +67,7 @@ class SearchPage {
             console.log('Search page initialized');
         } catch (error) {
             console.error('Failed to initialize search page:', error);
-            window.StateManager.setError('搜索页面初始化失败');
+            State.setError('搜索页面初始化失败');
         }
     }
 
@@ -77,8 +77,8 @@ class SearchPage {
     async loadFilters() {
         try {
             // 从状态管理器获取数据
-            this.categories = window.StateManager.get('products.categories') || [];
-            this.brands = window.StateManager.get('products.brands') || [];
+            this.categories = State.get('products.categories') || [];
+            this.brands = State.get('products.brands') || [];
 
             // 如果状态管理器中没有数据，直接从API加载
             if (this.categories.length === 0) {
@@ -262,8 +262,8 @@ class SearchPage {
      */
     bindEventListeners() {
         // 订阅状态变化
-        window.StateManager.subscribe('ui.loading', this.handleLoadingChange.bind(this));
-        window.StateManager.subscribe('ui.error', this.handleErrorChange.bind(this));
+        State.subscribe('ui.loading', this.handleLoadingChange.bind(this));
+        State.subscribe('ui.error', this.handleErrorChange.bind(this));
 
         // 订阅购物车变化
         State.subscribe('cart.itemCount', this.updateCartBadge.bind(this));
@@ -324,10 +324,14 @@ class SearchPage {
                 pageSize: this.pageSize
             };
 
-                  const response = await window.StateManager.searchProducts(searchParams);
+            const response = await State.searchProducts(searchParams);
+
+            // --- 调试日志 --- //
+            console.log('Search API Response:', response);
+            // ---------------- //
 
             if (response.success) {
-                this.searchResults = response.data.items || [];
+                this.searchResults = response.data.records || [];
                 this.renderSearchResults(response.data);
                 this.updatePagination(response.data);
                 this.updateSearchStats(response.data);
@@ -335,9 +339,9 @@ class SearchPage {
                 throw new Error(response.message || '搜索失败');
             }
         } catch (error) {
-            console.error('[1] Search failed:', error);
+            console.error('Search failed:', error);
             this.renderEmptyState('搜索失败，请稍后重试');
-            window.StateManager.setError(error.message);
+            State.setError(error.message);
         } finally {
             State.setLoading(false);
         }
@@ -348,14 +352,20 @@ class SearchPage {
      */
     renderSearchResults(data) {
         const container = document.querySelector('.products-grid');
+
+        // --- 调试日志 --- //
+        console.log('Rendering search results with data:', data);
+        console.log('Found container element:', container);
+        // ---------------- //
+
         if (!container) return;
 
-        if (!data.items || data.items.length === 0) {
+        if (!data.records || data.records.length === 0) {
             this.renderEmptyState();
             return;
         }
 
-        const productsHTML = data.items.map(product => this.createProductCard(product)).join('');
+        const productsHTML = data.records.map(product => this.createProductCard(product)).join('');
         container.innerHTML = productsHTML;
 
         // 绑定商品卡片事件
@@ -546,7 +556,7 @@ class SearchPage {
      */
     async addToCart(productId) {
         try {
-            const result = await window.StateManager.addToCart(productId, 1);
+            const result = await State.addToCart(productId, 1);
 
             if (result.success) {
                 this.showNotification('已添加到购物车', 'success');
@@ -600,8 +610,8 @@ class SearchPage {
         const minInput = document.querySelector('.price-input.min');
         const maxInput = document.querySelector('.price-input.max');
 
-        const min = minInput && minInput.value ? parseFloat(minInput.value) : null;
-        const max = maxInput && maxInput.value ? parseFloat(maxInput.value) : null;
+        const min = minInput ? parseFloat(minInput.value) || null : null;
+        const max = maxInput ? parseFloat(maxInput.value) || null : null;
 
         return { min, max };
     }
@@ -735,7 +745,7 @@ class SearchPage {
             const keyword = this.searchParams.keyword || '全部商品';
             const total = data.total || 0;
             const start = (this.currentPage - 1) * this.pageSize + 1;
-            const end = Math.min(start + data.items.length - 1, total);
+            const end = Math.min(start + data.records.length - 1, total);
 
             resultsCount.textContent = `显示 ${start}-${end} 个结果，共 ${total} 个 "${keyword}"`;
         }
@@ -823,7 +833,7 @@ class SearchPage {
      * 更新购物车徽章
      */
     updateCartBadge() {
-        const itemCount = window.StateManager.get('cart.itemCount');
+        const itemCount = State.get('cart.itemCount');
         const cartLink = document.querySelector('a[href="cart.html"]');
 
         if (cartLink) {
