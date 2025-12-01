@@ -3,18 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<<<<<<< HEAD
     <title>我的购物车 - E-Commerce</title>
-=======
-    <title>购物车 - E-Commerce</title>
->>>>>>> 7c980f3da029f3c6d0e2ad4458254312dbeaeda7
     <link rel="stylesheet" href="css/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
-<<<<<<< HEAD
     <div class="container">
         <!-- Header -->
         <header class="header">
@@ -27,29 +22,12 @@
                 </div>
 
                 <nav class="nav">
-=======
-    <!-- Header -->
-    <header class="header">
-        <div class="container">
-            <div class="header-content">
-                <div class="logo">
-                    <div class="logo-icon">
-                        <svg width="30" height="36" viewBox="0 0 30 36" fill="none">
-                            <path d="M3.75 8L15 14L26.25 8M3.75 8L15 2L26.25 8M3.75 8V28L15 34M26.25 8V28L15 34" stroke="#137FEC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                        </svg>
-                    </div>
-                    <h1 class="text-heading-2">E-Commerce</h1>
-                </div>
-
-                <nav class="nav-menu">
->>>>>>> 7c980f3da029f3c6d0e2ad4458254312dbeaeda7
                     <a href="index.html" class="nav-link">Home</a>
                     <a href="search.html" class="nav-link">Search</a>
                     <a href="cart.html" class="nav-link active">Cart</a>
                     <a href="order.html" class="nav-link">Orders</a>
                 </nav>
 
-<<<<<<< HEAD
                 <div class="header-actions">
                     <div class="header-icon">
                         <img src="assets/icons/search.png" alt="Settings" width="20" height="20">
@@ -109,196 +87,5 @@
     <script src="js/state.js"></script>
     <script src="js/auth.js"></script>
     <script src="js/cart.js"></script>
-=======
-                <div class="cart-icon-wrapper">
-                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                        <path d="M9 2C8.44772 2 8 2.44772 8 3C8 3.55228 8.44772 4 9 4H15C15.5523 4 16 3.55228 16 3C16 2.44772 15.5523 2 15 2H9Z" fill="#374151"/>
-                        <path d="M8 6C7.44772 6 7 6.44772 7 7C7 7.55228 7.44772 8 8 8H16C16.5523 8 17 7.55228 17 7C17 6.44772 16.5523 6 16 6H8Z" fill="#374151"/>
-                        <path d="M5 8C5 6.89543 5.89543 6 7 6H17C18.1046 6 19 6.89543 19 8V20C19 21.1046 18.1046 22 17 22H7C5.89543 22 5 21.1046 5 20V8Z" fill="#374151"/>
-                    </svg>
-                </div>
-            </div>
-        </div>
-    </header>
-
-    <!-- Main Content -->
-    <main class="main-content">
-        <div class="container">
-            <div style="display: flex; gap: 48px; align-items: stretch;">
-                <!-- Cart Items Section -->
-                <div style="flex: 1; display: flex; flex-direction: column; gap: 16px;">
-                    <!-- Cart Header -->
-                    <div class="text-heading-1" style="font-size: 35.7px; line-height: 1.26em; letter-spacing: -3.33px;">
-                        My Cart (3 items)
-                    </div>
-
-                    <!-- Select All Section -->
-                    <div style="display: flex; justify-content: space-between; align-items: center; gap: 583px; padding: 8px 16px 9px; border-bottom: 1px solid var(--mystic);">
-                        <div style="display: flex; align-items: center; gap: 12px;">
-                            <div style="width: 20px; height: 20px; border: 1px solid var(--geyser); border-radius: 4px; cursor: pointer;" onclick="toggleSelectAll()"></div>
-                            <span class="text-medium-14">Select All</span>
-                        </div>
-                        <button class="btn btn-link" style="color: var(--flamingo); display: flex; align-items: center; gap: 6px;" onclick="deleteSelected()">
-                            <svg width="18" height="22" viewBox="0 0 18 22" fill="none">
-                                <path d="M3 6H15M8 6V4C8 3 9 2 10 2H12C13 2 14 3 14 4V6M3 6L4 18C4 19 5 20 6 20H12C13 20 14 19 14 18L15 6M3 6H15" stroke="#EF4444" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                            </svg>
-                            Delete Selected
-                        </button>
-                    </div>
-
-                    <!-- Cart Items -->
-                    <div class="cart-items">
-                        <!-- Cart Item 1 -->
-                        <div class="cart-item">
-                            <div style="display: flex; align-items: center; gap: 4px; margin-top: 4px; width: 20px; height: 24px; cursor: pointer;" onclick="toggleItemSelect(this)">
-                                <div style="width: 20px; height: 20px; border: 1px solid var(--geyser); border-radius: 4px; display: flex; align-items: center; justify-content: center;">
-                                    <svg width="11" height="8" viewBox="0 0 11 8" fill="none" style="display: none;">
-                                        <path d="M1 4L4 7L10 1" stroke="#16A34A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                                    </svg>
-                                </div>
-                            </div>
-                            <div class="cart-item-image" style="background: linear-gradient(135deg, #8B7355, #A0826D);"></div>
-                            <div class="cart-item-details">
-                                <div class="cart-item-title">Vintage Leather Jacket</div>
-                                <div class="cart-item-variant">Color: Brown, Size: M</div>
-                            </div>
-                            <div class="cart-item-price">$120.00</div>
-                            <div class="quantity-controls">
-                                <button class="btn-icon" onclick="updateQuantity(this, -1)">-</button>
-                                <div style="width: 32px; display: flex; align-items: center; justify-content: center;" class="text-medium">1</div>
-                                <button class="btn-icon" onclick="updateQuantity(this, 1)">+</button>
-                            </div>
-                        </div>
-
-                        <!-- Cart Item 2 -->
-                        <div class="cart-item">
-                            <div style="display: flex; align-items: center; gap: 4px; margin-top: 4px; width: 20px; height: 24px; cursor: pointer;" onclick="toggleItemSelect(this)">
-                                <div style="width: 20px; height: 20px; border: 1px solid var(--geyser); border-radius: 4px; display: flex; align-items: center; justify-content: center;">
-                                    <svg width="11" height="8" viewBox="0 0 11 8" fill="none" style="display: none;">
-                                        <path d="M1 4L4 7L10 1" stroke="#16A34A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                                    </svg>
-                                </div>
-                            </div>
-                            <div class="cart-item-image" style="background: linear-gradient(135deg, #F5F5F5, #E8E8E8);"></div>
-                            <div class="cart-item-details">
-                                <div class="cart-item-title">Classic White T-Shirt</div>
-                                <div class="cart-item-variant">Color: White, Size: L</div>
-                            </div>
-                            <div class="cart-item-price">$25.00</div>
-                            <div class="quantity-controls">
-                                <button class="btn-icon" onclick="updateQuantity(this, -1)">-</button>
-                                <div style="width: 32px; display: flex; align-items: center; justify-content: center;" class="text-medium">2</div>
-                                <button class="btn-icon" onclick="updateQuantity(this, 1)">+</button>
-                            </div>
-                        </div>
-
-                        <!-- Cart Item 3 -->
-                        <div class="cart-item">
-                            <div style="display: flex; align-items: center; gap: 4px; margin-top: 4px; width: 20px; height: 24px; cursor: pointer;" onclick="toggleItemSelect(this)">
-                                <div style="width: 20px; height: 20px; border: 1px solid var(--geyser); border-radius: 4px; display: flex; align-items: center; justify-content: center;">
-                                    <svg width="11" height="8" viewBox="0 0 11 8" fill="none" style="display: none;">
-                                        <path d="M1 4L4 7L10 1" stroke="#16A34A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                                    </svg>
-                                </div>
-                            </div>
-                            <div class="cart-item-image" style="background: linear-gradient(135deg, #1E3A8A, #3B82F6);"></div>
-                            <div class="cart-item-details">
-                                <div class="cart-item-title">Denim Jeans</div>
-                                <div class="cart-item-variant">Color: Blue, Size: 32</div>
-                            </div>
-                            <div class="cart-item-price">$70.00</div>
-                            <div class="quantity-controls">
-                                <button class="btn-icon" onclick="updateQuantity(this, -1)">-</button>
-                                <div style="width: 32px; display: flex; align-items: center; justify-content: center;" class="text-medium">1</div>
-                                <button class="btn-icon" onclick="updateQuantity(this, 1)">+</button>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Order Summary Section -->
-                <div style="width: 350px; flex: 1;">
-                    <div class="order-summary">
-                        <h3 class="text-heading-3-bold">Order Summary</h3>
-
-                        <div style="display: flex; flex-direction: column; gap: 16px;">
-                            <!-- Subtotal -->
-                            <div class="summary-row">
-                                <span class="summary-label">Subtotal (3 items)</span>
-                                <span class="summary-value">$240.00</span>
-                            </div>
-
-                            <!-- Discount -->
-                            <div class="summary-row">
-                                <span class="summary-label">Discount</span>
-                                <span class="summary-value" style="color: var(--mountain-meadow);">-$0.00</span>
-                            </div>
-
-                            <!-- Shipping -->
-                            <div class="summary-row">
-                                <span class="summary-label">Shipping</span>
-                                <span class="summary-value">$5.00</span>
-                            </div>
-                        </div>
-
-                        <!-- Total -->
-                        <div class="summary-row total">
-                            <span class="text-heading-3">Total</span>
-                            <span class="summary-total">$245.00</span>
-                        </div>
-
-                        <!-- Coupon Code -->
-                        <div style="display: flex; gap: 8px; margin-top: 8px;">
-                            <input type="text" placeholder="Coupon Code" class="form-input" style="background-color: var(--porcelain); border-color: var(--geyser);">
-                            <button class="btn btn-outline" style="height: 44px;">Apply</button>
-                        </div>
-
-                        <!-- Checkout Button -->
-                        <a href="checkout.html" class="btn btn-primary btn-large">
-                            Proceed to Checkout
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </main>
-
-    <script src="js/main.js"></script>
-    <script>
-        function toggleSelectAll() {
-            const checkboxes = document.querySelectorAll('.cart-item .btn-icon').forEach(item => {
-                const checkbox = item.parentElement.parentElement.querySelector('div > div > svg');
-                if (checkbox) {
-                    checkbox.style.display = checkbox.style.display === 'none' ? 'block' : 'none';
-                }
-            });
-        }
-
-        function toggleItemSelect(element) {
-            const checkmark = element.querySelector('svg');
-            checkmark.style.display = checkmark.style.display === 'none' ? 'block' : 'none';
-        }
-
-        function updateQuantity(button, change) {
-            const quantityDiv = button.parentElement.querySelector('div');
-            let quantity = parseInt(quantityDiv.textContent);
-            quantity = Math.max(1, quantity + change);
-            quantityDiv.textContent = quantity;
-            updateTotals();
-        }
-
-        function deleteSelected() {
-            if (confirm('确定要删除选中的商品吗？')) {
-                // 这里添加删除逻辑
-                alert('已删除选中的商品');
-            }
-        }
-
-        function updateTotals() {
-            // 这里添加更新总价逻辑
-            console.log('Updating totals...');
-        }
-    </script>
->>>>>>> 7c980f3da029f3c6d0e2ad4458254312dbeaeda7
 </body>
 </html>

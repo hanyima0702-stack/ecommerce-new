@@ -56,8 +56,7 @@ class ApiClient {
             // 处理HTTP错误状态
             if (!response.ok) {
                 const errorData = await response.json().catch(() => ({}));
-                const errorMessage = errorData.message || errorData.error || `HTTP ${response.status}`;
-                throw new ApiError(response.status, errorMessage);
+                throw new ApiError(response.status, errorData.message || `HTTP ${response.status}`);
             }
 
             // 处理204 No Content响应
@@ -65,8 +64,7 @@ class ApiClient {
                 return { success: true };
             }
 
-            const jsonResponse = await response.json();
-            return jsonResponse;
+            return await response.json();
         } catch (error) {
             if (error.name === 'AbortError') {
                 throw new ApiError(408, '请求超时，请检查网络连接');

@@ -64,8 +64,9 @@ class SearchPage {
             // 绑定事件监听器
             this.bindEventListeners();
 
+            console.log('Search page initialized');
         } catch (error) {
-            console.error('Search page initialization failed:', error);
+            console.error('Failed to initialize search page:', error);
             window.StateManager.setError('搜索页面初始化失败');
         }
     }
@@ -314,16 +315,19 @@ class SearchPage {
      */
     async performSearch() {
         try {
+            State.setLoading(true);
+            State.setError(null);
+
             const searchParams = {
                 ...this.searchParams,
                 pageNum: this.currentPage,
                 pageSize: this.pageSize
             };
 
-            const response = await window.StateManager.searchProducts(searchParams);
+                  const response = await window.StateManager.searchProducts(searchParams);
 
             if (response.success) {
-                this.searchResults = response.data;
+                this.searchResults = response.data.items || [];
                 this.renderSearchResults(response.data);
                 this.updatePagination(response.data);
                 this.updateSearchStats(response.data);
@@ -331,8 +335,11 @@ class SearchPage {
                 throw new Error(response.message || '搜索失败');
             }
         } catch (error) {
-            console.error('Search failed:', error);
+            console.error('[1] Search failed:', error);
             this.renderEmptyState('搜索失败，请稍后重试');
+            window.StateManager.setError(error.message);
+        } finally {
+            State.setLoading(false);
         }
     }
 
@@ -341,12 +348,9 @@ class SearchPage {
      */
     renderSearchResults(data) {
         const container = document.querySelector('.products-grid');
-        if (!container) {
-            console.error('Products grid container not found');
-            return;
-        }
+        if (!container) return;
 
-        if (!data || !data.items || !Array.isArray(data.items) || data.items.length === 0) {
+        if (!data.items || data.items.length === 0) {
             this.renderEmptyState();
             return;
         }
@@ -888,4 +892,7 @@ class SearchPage {
     }
 }
 
-// 初始化代码已移至HTML中，避免重复初始化
+// 页面加载完成后初始化
+document.addEventListener('DOMContentLoaded', () => {
+    window.searchPage = new SearchPage();
+});

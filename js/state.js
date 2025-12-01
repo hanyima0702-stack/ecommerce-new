@@ -471,7 +471,7 @@ class StateManager {
 
             if (response.success) {
                 this.setState('products.searchResults', response.data.items || []);
-                return response;
+                return { success: true, data: response.data };
             } else {
                 throw new Error(response.message || '搜索失败');
             }
