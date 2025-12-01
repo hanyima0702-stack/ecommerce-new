@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<<<<<<< HEAD
+    <title>结账 - E-Commerce</title>
+=======
+    <title>安全结账 - E-Commerce</title>
+>>>>>>> 7c980f3da029f3c6d0e2ad4458254312dbeaeda7
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+<<<<<<< HEAD
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-container">
+                <div class="logo-container">
+                    <div class="logo-icon">
+                        <img src="assets/icons/logo.png" alt="E-Commerce Logo" width="30" height="36">
+                    </div>
+                    <h1 class="logo-text">E-Commerce</h1>
+                </div>
+
+                <nav class="nav">
+=======
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <div class="logo-icon">
+                        <svg width="30" height="36" viewBox="0 0 30 36" fill="none">
+                            <path d="M3.75 8L15 14L26.25 8M3.75 8L15 2L26.25 8M3.75 8V28L15 34M26.25 8V28L15 34" stroke="#137FEC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h1 class="text-heading-2">E-Commerce</h1>
+                </div>
+
+                <nav class="nav-menu">
+>>>>>>> 7c980f3da029f3c6d0e2ad4458254312dbeaeda7
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="search.html" class="nav-link">Search</a>
+                    <a href="cart.html" class="nav-link">Cart</a>
+                    <a href="order.html" class="nav-link">Orders</a>
+                </nav>
+
+<<<<<<< HEAD
+                <div class="secure-checkout">
+                    <img src="assets/icons/security.png" alt="Secure" width="24" height="24">
+                    <span>Secure Checkout</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main checkout-main">
+            <div class="checkout-container">
+                <!-- Checkout Progress -->
+                <div class="checkout-progress">
+                    <div class="progress-step active">
+                        <span>配送</span>
+                        <img src="assets/icons/check.png" alt="Check" width="18" height="18">
+                    </div>
+                    <div class="progress-step active">
+                        <span>付款</span>
+                        <img src="assets/icons/check.png" alt="Check" width="18" height="18">
+                    </div>
+                    <div class="progress-step">
+                        <span>确认</span>
+                    </div>
+                </div>
+
+                <!-- Checkout Content -->
+                <div class="checkout-content">
+                    <!-- Checkout Form -->
+                    <div class="checkout-form">
+                        <h1 class="page-title">完成您的订单</h1>
+                        <p class="page-subtitle">请填写以下详细信息以完成您的购买。</p>
+
+                        <!-- Shipping Information -->
+                        <div class="checkout-section completed">
+                            <div class="section-header">
+                                <h3>1. 配送信息</h3>
+                                <div class="status-completed">
+                                    <span>已完成</span>
+                                    <img src="assets/icons/check.png" alt="Check" width="24" height="24">
+                                </div>
+                            </div>
+                            <div class="section-content">
+                                <p>John Doe<br>
+                                123 Maple Street, Anytown, CA 12345<br>
+                                United States</p>
+                            </div>
+                        </div>
+
+                        <!-- Shipping Method -->
+                        <div class="checkout-section">
+                            <div class="section-header">
+                                <h3>2. 运输方式</h3>
+                                <img src="assets/icons/check.png" alt="Toggle" width="24" height="24">
+                            </div>
+                            <div class="section-content">
+                                <div class="shipping-options">
+                                    <label class="shipping-option selected">
+                                        <input type="radio" name="shipping" checked>
+                                        <div class="shipping-info">
+                                            <div class="shipping-details">
+                                                <h4>标准快递</h4>
+                                                <p>预计 5-7 个工作日送达</p>
+                                            </div>
+                                            <span class="shipping-price">¥15.00</span>
+                                        </div>
+                                    </label>
+                                    <label class="shipping-option">
+                                        <input type="radio" name="shipping">
+                                        <div class="shipping-info">
+                                            <div class="shipping-details">
+                                                <h4>加急快递</h4>
+                                                <p>预计 1-2 个工作日送达</p>
+                                            </div>
+                                            <span class="shipping-price">¥30.00</span>
+                                        </div>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Payment Information -->
+                        <div class="checkout-section active">
+                            <div class="section-header">
+                                <h3>3. 付款详情</h3>
+                                <img src="assets/icons/check.png" alt="Toggle" width="24" height="24">
+                            </div>
+                            <div class="section-content">
+                                <p class="payment-note">我们接受:</p>
+                                <div class="payment-methods">
+                                    <img src="assets/icons/credit-card.png" alt="Visa" width="24" height="24">
+                                    <img src="assets/icons/credit-card.png" alt="Mastercard" width="24" height="24">
+                                    <img src="assets/icons/credit-card.png" alt="Amex" width="24" height="24">
+                                </div>
+
+                                <form class="payment-form">
+                                    <!-- Cardholder Name -->
+                                    <div class="form-group">
+                                        <label>持卡人姓名</label>
+                                        <input type="text" placeholder="输入卡上的姓名" class="form-input">
+                                    </div>
+
+                                    <!-- Card Number -->
+                                    <div class="form-group">
+                                        <label>卡号</label>
+                                        <div class="card-number-input">
+                                            <input type="text" placeholder="0000 0000 0000 0000" class="form-input">
+                                            <img src="assets/icons/credit-card.png" alt="Card" width="24" height="24">
+                                        </div>
+                                    </div>
+
+                                    <!-- Expiry and CVV -->
+                                    <div class="form-row">
+                                        <div class="form-group">
+                                            <label>有效期</label>
+                                            <input type="text" placeholder="MM / YY" class="form-input">
+                                        </div>
+                                        <div class="form-group">
+                                            <label>安全码 (CVV)</label>
+                                            <div class="cvv-input">
+                                                <input type="text" placeholder="123" class="form-input error">
+                                                <img src="assets/icons/info.png" alt="Info" width="16" height="16">
+                                            </div>
+                                            <p class="error-message">请输入有效的安全码</p>
+                                        </div>
+                                    </div>
+
+                                    <!-- Save Card -->
+                                    <div class="form-group">
+                                        <label class="checkbox-label">
+                                            <input type="checkbox">
+                                            <span>保存此卡信息以便下次使用</span>
+                                        </label>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Order Summary -->
+                    <div class="order-summary-sidebar">
+                        <h3 class="summary-title">您的订单</h3>
+
+                        <div class="order-items">
+                            <!-- Order Item 1 -->
+                            <div class="order-item">
+                                <img src="assets/icons/cart.png" alt="Product" width="64" height="64">
+                                <div class="item-info">
+                                    <h4>简约白T恤</h4>
+                                    <p>数量: 1</p>
+                                </div>
+                                <span class="item-price">¥120.00</span>
+                            </div>
+
+                            <!-- Order Item 2 -->
+                            <div class="order-item">
+                                <img src="assets/icons/cart.png" alt="Product" width="64" height="64">
+                                <div class="item-info">
+                                    <h4>红色跑鞋</h4>
+                                    <p>数量: 1</p>
+                                </div>
+                                <span class="item-price">¥450.00</span>
+                            </div>
+                        </div>
+
+                        <!-- Order Total -->
+                        <div class="order-totals">
+                            <div class="total-row">
+                                <span>小计</span>
+                                <span>¥570.00</span>
+                            </div>
+                            <div class="total-row">
+                                <span>运费</span>
+                                <span>¥15.00</span>
+                            </div>
+                            <div class="total-row">
+                                <span>税费</span>
+                                <span>¥52.65</span>
+                            </div>
+                            <div class="total-divider"></div>
+                            <div class="total-row final-total">
+                                <span>总计</span>
+                                <span>¥637.65</span>
+                            </div>
+                        </div>
+
+                        <!-- Checkout Button -->
+                        <button class="checkout-btn">
+                            <img src="assets/icons/security.png" alt="Secure" width="24" height="24">
+                            确认并支付
+                        </button>
+
+                        <!-- Security Note -->
+                        <div class="security-note">
+                            <img src="assets/icons/security.png" alt="Security" width="16" height="16">
+                            <span>SSL 安全支付</span>
+=======
+                <div style="display: flex; align-items: center; gap: 16px;">
+                    <div style="width: 24px; height: 28px; display: flex; align-items: center; justify-content: center;">
+                        <svg width="24" height="28" viewBox="0 0 24 28" fill="none">
+                            <path d="M3.75 8L15 14L26.25 8M3.75 8L15 2L26.25 8M3.75 8V28L15 34M26.25 8V28L15 34" stroke="#137FEC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <span class="text-medium-14">Secure Checkout</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <div style="display: flex; gap: 48px; align-items: stretch; padding: 48px 352px;">
+                <!-- Checkout Form Section -->
+                <div style="flex: 1; display: flex; flex-direction: column; gap: 32px;">
+                    <!-- Progress Steps -->
+                    <div class="checkout-steps">
+                        <div class="step">
+                            <span class="step-text active">配送</span>
+                        </div>
+                        <div class="step-separator">
+                            <svg width="18" height="22" viewBox="0 0 18 22" fill="none">
+                                <path d="M6 11L6.5 15.5L11 11" stroke="#137FEC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <div class="step">
+                            <span class="step-text pending">付款</span>
+                        </div>
+                        <div class="step-separator">
+                            <svg width="18" height="22" viewBox="0 0 18 22" fill="none">
+                                <path d="M6 11L6.5 15.5L11 11" stroke="#9CA3AF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <div class="step">
+                            <span class="step-text pending">确认</span>
+                        </div>
+                    </div>
+
+                    <!-- Welcome Message -->
+                    <div>
+                        <h1 class="text-extra-bold">完成您的订单</h1>
+                        <p class="text-regular" style="margin-top: 8px;">请填写以下详细信息以完成您的购买。</p>
+                    </div>
+
+                    <!-- Shipping Information Section -->
+                    <div class="checkout-section">
+                        <div class="section-header">
+                            <div style="display: flex; gap: 32px; align-items: flex-end;">
+                                <h3 class="text-summary">1. 配送信息</h3>
+                                <div style="display: flex; align-items: center; gap: 32px; padding-bottom: 2px;">
+                                    <span class="text-medium-14" style="color: var(--salem);">已完成</span>
+                                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                        <path d="M6.17 10.71L11.66 5.22" stroke="#16A34A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <circle cx="3.33" cy="13.54" r="3.33" stroke="#16A34A" stroke-width="2"/>
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="section-content" style="padding-top: 9px;">
+                            <div class="text-regular">
+                                John Doe<br>
+                                123 Maple Street, Anytown, CA 12345<br>
+                                United States
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Shipping Method Section -->
+                    <div class="checkout-section">
+                        <div class="section-header">
+                            <div style="display: flex; gap: 32px; align-items: flex-end;">
+                                <h3 class="text-summary">2. 运输方式</h3>
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" style="color: #9CA3AF;">
+                                    <circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="2"/>
+                                    <path d="M5 8H11" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="section-content">
+                            <!-- Standard Shipping -->
+                            <div class="shipping-option selected" onclick="selectShipping(this)">
+                                <div style="display: flex; align-items: center; gap: 12px;">
+                                    <div style="width: 16px; height: 16px; background-color: var(--azure-radiance); border-radius: 9999px;"></div>
+                                    <div>
+                                        <div class="text-medium">标准快递</div>
+                                        <div class="text-regular">预计 5-7 个工作日送达</div>
+                                    </div>
+                                </div>
+                                <span class="text-medium">¥15.00</span>
+                            </div>
+
+                            <!-- Express Shipping -->
+                            <div class="shipping-option" onclick="selectShipping(this)">
+                                <div style="display: flex; align-items: center; gap: 12px;">
+                                    <div style="width: 16px; height: 16px; border: 2px solid var(--mischka); border-radius: 9999px; background-color: var(--white);"></div>
+                                    <div>
+                                        <div class="text-medium">加急快递</div>
+                                        <div class="text-regular">预计 1-2 个工作日送达</div>
+                                    </div>
+                                </div>
+                                <span class="text-medium">¥30.00</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Payment Details Section -->
+                    <div class="checkout-section" style="border: 1px solid var(--azure-radiance);">
+                        <div class="section-header">
+                            <div style="display: flex; gap: 32px; align-items: flex-end;">
+                                <h3 class="text-summary">3. 付款详情</h3>
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" style="color: #9CA3AF;">
+                                    <circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="2"/>
+                                    <path d="M5 8H11" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="section-content" style="display: flex; flex-direction: column; gap: 16px;">
+                            <!-- Accepted Payment Methods -->
+                            <div>
+                                <div class="text-regular" style="margin-bottom: 8px;">我们接受:</div>
+                                <div style="display: flex; gap: 8px; align-items: center;">
+                                    <div style="width: 24px; height: 24px; border-radius: 4px; background: linear-gradient(135deg, #1E3A8A, #3B82F6);"></div>
+                                    <div style="width: 24px; height: 24px; border-radius: 4px; background: linear-gradient(135deg, #DC2626, #EF4444);"></div>
+                                    <div style="width: 24px; height: 24px; border-radius: 4px; background: linear-gradient(135deg, #059669, #10B981);"></div>
+                                </div>
+                            </div>
+
+                            <!-- Payment Form -->
+                            <div>
+                                <!-- Cardholder Name -->
+                                <div class="form-group">
+                                    <label class="form-label">持卡人姓名</label>
+                                    <input type="text" class="form-input" placeholder="输入卡上的姓名" style="padding-right: 606px;">
+                                </div>
+
+                                <!-- Card Number -->
+                                <div class="form-group">
+                                    <label class="form-label">卡号</label>
+                                    <div style="position: relative;">
+                                        <input type="text" class="form-input" placeholder="0000 0000 0000 0000" style="padding-right: 41px; height: 48px;">
+                                        <div style="position: absolute; right: 12px; top: 10px; width: 24px; height: 28px; color: var(--gray-chateau);">
+                                            <svg width="24" height="28" viewBox="0 0 24 28" fill="none">
+                                                <rect x="3" y="7" width="18" height="14" rx="2" stroke="#9CA3AF" stroke-width="1.5"/>
+                                                <path d="M3 11H21" stroke="#9CA3AF" stroke-width="1.5"/>
+                                                <path d="M7 18H9" stroke="#9CA3AF" stroke-width="1.5"/>
+                                                <path d="M7 15H13" stroke="#9CA3AF" stroke-width="1.5"/>
+                                            </svg>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Expiry and CVV -->
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label class="form-label">有效期</label>
+                                        <input type="text" class="form-input" placeholder="MM / YY" style="padding-right: 280px;">
+                                    </div>
+                                    <div class="form-group">
+                                        <label class="form-label" style="display: flex; align-items: center; gap: 8px; margin-bottom: 8px;">
+                                            安全码 (CVV)
+                                            <svg width="16" height="20" viewBox="0 0 16 20" fill="none">
+                                                <path d="M8 2C11.3137 2 14 4.68629 14 8C14 11.3137 11.3137 14 8 14C4.68629 14 2 11.3137 2 8C2 4.68629 4.68629 2 8 2Z" stroke="#617589" stroke-width="1.5"/>
+                                                <path d="M8 5V8L10 10" stroke="#617589" stroke-width="1.5" stroke-linecap="round"/>
+                                                <path d="M8 16V18" stroke="#617589" stroke-width="1.5" stroke-linecap="round"/>
+                                            </svg>
+                                        </label>
+                                        <input type="text" class="form-input" value="123" style="border-color: var(--flamingo); padding-right: 314px;">
+                                        <div class="text-label" style="margin-top: 4px;">请输入有效的安全码</div>
+                                    </div>
+                                </div>
+
+                                <!-- Save Card -->
+                                <div style="display: flex; align-items: center; gap: 8px; margin-top: 8px;">
+                                    <div style="width: 16px; height: 18px; display: flex; align-items: center; justify-content: center;">
+                                        <div style="width: 16px; height: 16px; border: 1px solid var(--mischka); border-radius: 4px; background-color: var(--white);"></div>
+                                    </div>
+                                    <span class="text-regular">保存此卡信息以便下次使用</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Order Summary Section -->
+                <div style="width: 388px; display: flex; flex-direction: column; gap: 24px;">
+                    <div class="order-summary">
+                        <h3 class="text-heading-3-bold">您的订单</h3>
+
+                        <!-- Order Items -->
+                        <div style="display: flex; flex-direction: column; gap: 17px;">
+                            <!-- Item 1 -->
+                            <div style="display: flex; align-items: center; gap: 16px; padding-bottom: 17px; border-bottom: 1px solid var(--athens-gray);">
+                                <div style="width: 64px; height: 64px; border-radius: 8px; background: linear-gradient(135deg, #F5F5F5, #E8E8E8);"></div>
+                                <div style="flex: 1;">
+                                    <div class="text-medium">简约白T恤</div>
+                                    <div class="text-regular">数量: 1</div>
+                                </div>
+                                <span class="text-medium">¥120.00</span>
+                            </div>
+
+                            <!-- Item 2 -->
+                            <div style="display: flex; align-items: center; gap: 16px; padding-bottom: 17px; border-bottom: 1px solid var(--athens-gray);">
+                                <div style="width: 64px; height: 64px; border-radius: 8px; background: linear-gradient(135deg, #DC2626, #EF4444);"></div>
+                                <div style="flex: 1;">
+                                    <div class="text-medium">红色跑鞋</div>
+                                    <div class="text-regular">数量: 1</div>
+                                </div>
+                                <span class="text-medium">¥450.00</span>
+                            </div>
+                        </div>
+
+                        <!-- Order Totals -->
+                        <div style="display: flex; flex-direction: column; gap: 16px;">
+                            <div class="summary-row">
+                                <span class="text-regular">小计</span>
+                                <span class="text-regular">¥570.00</span>
+                            </div>
+                            <div class="summary-row">
+                                <span class="text-regular">运费</span>
+                                <span class="text-regular">¥15.00</span>
+                            </div>
+                            <div class="summary-row">
+                                <span class="text-regular">税费</span>
+                                <span class="text-regular">¥52.65</span>
+                            </div>
+                        </div>
+
+                        <!-- Total -->
+                        <div class="summary-row total" style="padding-top: 17px;">
+                            <span class="text-summary">总计</span>
+                            <span class="text-extra-bold" style="font-size: 24px; line-height: 1.33em;">¥637.65</span>
+                        </div>
+
+                        <!-- Submit Button -->
+                        <button class="btn btn-primary btn-large" onclick="processPayment()">
+                            <svg width="18" height="24" viewBox="0 0 18 24" fill="none" style="margin-right: 8px;">
+                                <path d="M4.23 3.3L13.77 12L4.23 20.7" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            确认并支付
+                        </button>
+
+                        <!-- Security Badge -->
+                        <div style="display: flex; align-items: center; justify-content: center; gap: 8px; margin-top: 8px;">
+                            <svg width="16" height="20" viewBox="0 0 16 20" fill="none">
+                                <path d="M8 2C11.3137 2 14 4.68629 14 8C14 11.3137 11.3137 14 8 14C4.68629 14 2 11.3137 2 8C2 4.68629 4.68629 2 8 2Z" stroke="#617589" stroke-width="1.5"/>
+                                <path d="M8 5V8L10 10" stroke="#617589" stroke-width="1.5" stroke-linecap="round"/>
+                                <path d="M8 16V18" stroke="#617589" stroke-width="1.5" stroke-linecap="round"/>
+                            </svg>
+                            <span class="text-regular">SSL 安全支付</span>
+>>>>>>> 7c980f3da029f3c6d0e2ad4458254312dbeaeda7
+                        </div>
+                    </div>
+                </div>
+            </div>
+<<<<<<< HEAD
+        </main>
+    </div>
+
+    <script src="js/main.js"></script>
+=======
+        </div>
+    </main>
+
+    <script src="js/main.js"></script>
+    <script>
+        function selectShipping(element) {
+            // Remove selected class from all options
+            document.querySelectorAll('.shipping-option').forEach(option => {
+                option.classList.remove('selected');
+                const radio = option.querySelector('div > div');
+                radio.style.backgroundColor = 'var(--white)';
+                radio.style.border = '2px solid var(--mischka)';
+            });
+
+            // Add selected class to clicked option
+            element.classList.add('selected');
+            const radio = element.querySelector('div > div');
+            radio.style.backgroundColor = 'var(--azure-radiance)';
+            radio.style.border = 'none';
+
+            // Update shipping cost in summary
+            updateShippingCost(element);
+        }
+
+        function updateShippingCost(element) {
+            const costText = element.querySelector('.text-medium:last-child').textContent;
+            const shippingCost = costText.replace('¥', '');
+            console.log('Shipping cost updated to:', shippingCost);
+            // Here you would update the order summary total
+        }
+
+        function processPayment() {
+            // Validate form
+            const cardNumber = document.querySelector('input[placeholder="0000 0000 0000 0000"]').value;
+            const cardName = document.querySelector('input[placeholder="输入卡上的姓名"]').value;
+            const cvv = document.querySelector('input[value="123"]').value;
+
+            if (!cardNumber || !cardName || !cvv) {
+                alert('请填写所有必填字段');
+                return;
+            }
+
+            if (cardNumber.replace(/\s/g, '').length !== 16) {
+                alert('请输入有效的卡号');
+                return;
+            }
+
+            // Process payment
+            alert('支付处理成功！订单号：' + generateOrderNumber());
+            window.location.href = 'order.html';
+        }
+
+        function generateOrderNumber() {
+            const date = new Date();
+            const year = date.getFullYear();
+            const month = String(date.getMonth() + 1).padStart(2, '0');
+            const day = String(date.getDate()).padStart(2, '0');
+            const random = Math.floor(Math.random() * 1000).toString().padStart(3, '0');
+            return `${year}${month}${day}${random}`;
+        }
+
+        // Format card number input
+        document.querySelector('input[placeholder="0000 0000 0000 0000"]').addEventListener('input', function(e) {
+            let value = e.target.value.replace(/\s/g, '');
+            let formattedValue = value.match(/.{1,4}/g)?.join(' ') || value;
+            e.target.value = formattedValue;
+        });
+
+        // Format expiry date input
+        document.querySelector('input[placeholder="MM / YY"]').addEventListener('input', function(e) {
+            let value = e.target.value.replace(/\D/g, '');
+            if (value.length >= 2) {
+                value = value.slice(0, 2) + ' / ' + value.slice(2, 4);
+            }
+            e.target.value = value;
+        });
+    </script>
+>>>>>>> 7c980f3da029f3c6d0e2ad4458254312dbeaeda7
+</body>
+</html>

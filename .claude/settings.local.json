@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__TalkToFigma__get_node_info"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

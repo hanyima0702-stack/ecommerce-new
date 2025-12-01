@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<<<<<<< HEAD
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>搜索结果 - E-Commerce</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-container">
+                <div class="logo-container">
+                    <div class="logo-icon">
+                        <img src="assets/icons/logo.png" alt="E-Commerce Logo" width="30" height="36">
+                    </div>
+                    <h1 class="logo-text">E-Commerce</h1>
+                </div>
+
+                <nav class="nav">
+=======
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>商品搜索 - E-Commerce</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <div class="logo-icon">
+                        <svg width="30" height="36" viewBox="0 0 30 36" fill="none">
+                            <path d="M3.75 8L15 14L26.25 8M3.75 8L15 2L26.25 8M3.75 8V28L15 34M26.25 8V28L15 34" stroke="#137FEC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h1 class="text-heading-2">E-Commerce</h1>
+                </div>
+
+                <nav class="nav-menu">
+>>>>>>> 7c980f3da029f3c6d0e2ad4458254312dbeaeda7
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="search.html" class="nav-link active">Search</a>
+                    <a href="cart.html" class="nav-link">Cart</a>
+                    <a href="order.html" class="nav-link">Orders</a>
+                </nav>
+
+<<<<<<< HEAD
+                <div class="profile-icon" data-action="login">
+                    <img src="assets/icons/profile.png" alt="Profile" width="24" height="24">
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main search-main">
+            <div class="search-container">
+                <!-- Search Header -->
+                <div class="search-header">
+                    <h1 class="page-title">Search Results</h1>
+                    <p class="search-subtitle">Find the products you're looking for by name, category, or keyword.</p>
+
+                    <!-- Search Bar -->
+                    <div class="search-bar">
+                        <img src="assets/icons/search.png" alt="Search" class="search-icon">
+                        <input type="text" placeholder="搜索商品..." class="search-input">
+                        <button class="search-btn">
+                            <img src="assets/icons/search.png" alt="Search" width="24" height="24">
+                        </button>
+                    </div>
+                </div>
+
+                <div class="search-content">
+                    <!-- Filters Sidebar -->
+                    <aside class="filters-sidebar">
+                        <div class="filter-section">
+                            <div class="filter-header">
+                                <h3>Filters</h3>
+                                <img src="assets/icons/search.png" alt="Toggle" width="24" height="24">
+                            </div>
+
+                            <!-- Category Filter -->
+                            <div class="filter-group">
+                                <div class="filter-group-header">
+                                    <h4>商品分类</h4>
+                                    <img src="assets/icons/toggle.png" alt="Toggle" width="24" height="24">
+                                </div>
+                                <div class="filter-options category-filters">
+                                    <!-- 动态加载分类选项 -->
+                                </div>
+                            </div>
+
+                            <!-- Brand Filter -->
+                            <div class="filter-group">
+                                <div class="filter-group-header">
+                                    <h4>品牌</h4>
+                                    <img src="assets/icons/toggle.png" alt="Toggle" width="24" height="24">
+                                </div>
+                                <div class="filter-options brand-filters">
+                                    <!-- 动态加载品牌选项 -->
+                                </div>
+                            </div>
+
+                            <!-- Price Range Filter -->
+                            <div class="filter-group">
+                                <div class="filter-group-header">
+                                    <h4>价格区间</h4>
+                                    <img src="assets/icons/toggle.png" alt="Toggle" width="24" height="24">
+                                </div>
+                                <div class="price-range-filter">
+                                    <input type="number" placeholder="最低价" class="price-input min">
+                                    <span>-</span>
+                                    <input type="number" placeholder="最高价" class="price-input max">
+                                </div>
+                            </div>
+
+                            <!-- Rating Filter -->
+                            <div class="filter-group">
+                                <div class="filter-group-header">
+                                    <h4>用户评分</h4>
+                                    <img src="assets/icons/toggle.png" alt="Toggle" width="24" height="24">
+                                </div>
+                                <div class="filter-options rating-filter">
+                                    <label class="filter-option">
+                                        <input type="checkbox" value="4">
+                                        <span>4星以上</span>
+                                    </label>
+                                    <label class="filter-option">
+                                        <input type="checkbox" value="3">
+                                        <span>3星以上</span>
+                                    </label>
+                                    <label class="filter-option">
+                                        <input type="checkbox" value="2">
+                                        <span>2星以上</span>
+                                    </label>
+                                </div>
+                            </div>
+
+                            <!-- Feature Filter -->
+                            <div class="filter-group">
+                                <div class="filter-group-header">
+                                    <h4>商品特性</h4>
+                                    <img src="assets/icons/toggle.png" alt="Toggle" width="24" height="24">
+                                </div>
+                                <div class="filter-options feature-filter">
+                                    <label class="filter-option">
+                                        <input type="checkbox" value="featured">
+                                        <span>推荐商品</span>
+                                    </label>
+                                    <label class="filter-option">
+                                        <input type="checkbox" value="new">
+                                        <span>新品上市</span>
+                                    </label>
+                                    <label class="filter-option">
+                                        <input type="checkbox" value="hot">
+                                        <span>热销商品</span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                    </aside>
+
+                    <!-- Search Results -->
+                    <div class="search-results">
+                        <!-- Results Header -->
+                        <div class="results-header">
+                            <p class="results-count">搜索商品中...</p>
+                            <div class="sort-dropdown">
+                                <label>排序方式:</label>
+                                <select class="sort-select">
+                                    <option value="created_time-desc">最新上架</option>
+                                    <option value="created_time-asc">上架时间</option>
+                                    <option value="price-asc">价格：低到高</option>
+                                    <option value="price-desc">价格：高到低</option>
+                                    <option value="sales-desc">销量：高到低</option>
+                                    <option value="sales-asc">销量：低到高</option>
+                                    <option value="average_rating-desc">评分：高到低</option>
+                                    <option value="average_rating-asc">评分：低到高</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- Products Grid - 动态内容 -->
+                        <div class="products-grid">
+                            <!-- 商品卡片将通过JavaScript动态加载 -->
+                        </div>
+
+                        <!-- Pagination - 动态内容 -->
+                        <div class="pagination">
+                            <!-- 分页按钮将通过JavaScript动态生成 -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script>
+        // 等待所有脚本加载完成
+        let initializationAttempts = 0;
+        const maxInitializationAttempts = 50; // 最多尝试5秒
+
+        function checkDependencies() {
+            initializationAttempts++;
+
+            if (typeof window.StateManager !== 'undefined') {
+                console.log('StateManager 已就绪，尝试初始化搜索页面...');
+
+                // 防止重复初始化
+                if (typeof window.searchPage === 'undefined') {
+                    console.log('SearchPage 未定义，开始初始化...');
+                    window.searchPage = new SearchPage();
+                    console.log('SearchPage 初始化完成');
+                } else {
+                    console.log('SearchPage 已存在，跳过重复初始化');
+                }
+            } else {
+                if (initializationAttempts < maxInitializationAttempts) {
+                    console.log(`等待依赖初始化，100ms后重试 (${initializationAttempts}/${maxInitializationAttempts})...`);
+                    setTimeout(() => checkDependencies(), 100);
+                } else {
+                    console.error('依赖初始化超时，请检查脚本加载顺序');
+                }
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', checkDependencies);
+    </script>
+    <script>
+        // 等待所有脚本加载完成
+        let initializationAttempts = 0;
+        const maxInitializationAttempts = 50; // 最多尝试5秒
+
+        function checkDependencies() {
+            initializationAttempts++;
+
+            if (typeof window.StateManager !== 'undefined') {
+                console.log('StateManager 已就绪，尝试初始化搜索页面...');
+
+                // 防止重复初始化
+                if (typeof window.searchPage === 'undefined') {
+                    console.log('SearchPage 未定义，开始初始化...');
+                    window.searchPage = new SearchPage();
+                    console.log('SearchPage 初始化完成');
+                } else {
+                    console.log('SearchPage 已存在，跳过重复初始化');
+                }
+            } else {
+                if (initializationAttempts < maxInitializationAttempts) {
+                    console.log(`等待依赖初始化，100ms后重试 (${initializationAttempts}/${maxInitializationAttempts})...`);
+                    setTimeout(() => checkDependencies(), 100);
+                } else {
+                    console.error('依赖初始化超时，请检查脚本加载顺序');
+                }
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', checkDependencies);
+    </script>
+    <script src="js/main.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/state.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/search.js"></script>
+</body>
+
+=======
+                <div class="cart-icon-wrapper">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path d="M9 2C8.44772 2 8 2.44772 8 3C8 3.55228 8.44772 4 9 4H15C15.5523 4 16 3.55228 16 3C16 2.44772 15.5523 2 15 2H9Z" fill="#374151"/>
+                        <path d="M8 6C7.44772 6 7 6.44772 7 7C7 7.55228 7.44772 8 8 8H16C16.5523 8 17 7.55228 17 7C17 6.44772 16.5523 6 16 6H8Z" fill="#374151"/>
+                        <path d="M5 8C5 6.89543 5.89543 6 7 6H17C18.1046 6 19 6.89543 19 8V20C19 21.1046 18.1046 22 17 22H7C5.89543 22 5 21.1046 5 20V8Z" fill="#374151"/>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Search Section -->
+            <div style="padding: 40px 0;">
+                <div class="text-center">
+                    <h1 class="text-heading-1" style="margin-bottom: 24px;">商品搜索</h1>
+                    <div class="search-container" style="max-width: 600px; margin: 0 auto; height: 56px; padding: 0 17px;">
+                        <svg width="24" height="28" viewBox="0 0 24 28" fill="none">
+                            <circle cx="11" cy="11" r="8" stroke="#617589" stroke-width="2"/>
+                            <path d="M21 21L16.65 16.65" stroke="#617589" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                        <input type="text" id="searchInput" class="search-input" placeholder="搜索商品名称、品牌或分类..." style="font-size: 18px;">
+                        <button class="btn btn-primary" style="padding: 12px 24px; height: 44px;" onclick="performSearch()">搜索</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Filters Section -->
+            <div style="padding: 20px 0;">
+                <div class="search-filters" style="display: flex; gap: 16px; align-items: center; flex-wrap: wrap;">
+                    <span class="text-medium" style="margin-right: 8px;">筛选:</span>
+
+                    <!-- Category Filter -->
+                    <select class="form-input" style="width: auto; padding: 8px 12px;" onchange="applyFilters()">
+                        <option value="">所有分类</option>
+                        <option value="electronics">电子产品</option>
+                        <option value="clothing">服装</option>
+                        <option value="home">家居</option>
+                        <option value="books">图书</option>
+                        <option value="sports">运动</option>
+                    </select>
+
+                    <!-- Price Range Filter -->
+                    <select class="form-input" style="width: auto; padding: 8px 12px;" onchange="applyFilters()">
+                        <option value="">价格区间</option>
+                        <option value="0-100">¥0 - ¥100</option>
+                        <option value="100-500">¥100 - ¥500</option>
+                        <option value="500-1000">¥500 - ¥1000</option>
+                        <option value="1000+">¥1000+</option>
+                    </select>
+
+                    <!-- Sort Filter -->
+                    <select class="form-input" style="width: auto; padding: 8px 12px;" onchange="applyFilters()">
+                        <option value="relevance">相关度</option>
+                        <option value="price-low">价格从低到高</option>
+                        <option value="price-high">价格从高到低</option>
+                        <option value="newest">最新上架</option>
+                        <option value="bestseller">销量最高</option>
+                    </select>
+
+                    <button class="btn btn-outline" onclick="clearFilters()">清除筛选</button>
+                </div>
+            </div>
+
+            <!-- Search Results -->
+            <div id="searchResults" style="padding: 20px 0;">
+                <!-- Results Header -->
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px;">
+                    <div class="text-regular">
+                        找到 <span id="resultCount" class="text-bold">12</span> 个商品
+                    </div>
+                    <div id="searchTerm" class="text-medium" style="color: var(--azure-radiance);"></div>
+                </div>
+
+                <!-- Product Grid -->
+                <div class="product-grid" id="productGrid">
+                    <!-- Product 1 -->
+                    <div class="product-card" data-category="electronics" data-price="299">
+                        <div class="product-image" style="background: linear-gradient(135deg, #1E40AF, #3B82F6);"></div>
+                        <div class="product-info">
+                            <h3 class="product-title">无线蓝牙耳机</h3>
+                            <p class="product-description">高品质音效，舒适佩戴，长续航时间</p>
+                            <div class="product-price">¥299.00</div>
+                            <button class="btn btn-primary" style="width: 100%;" onclick="addToCart('无线蓝牙耳机', 299)">加入购物车</button>
+                        </div>
+                    </div>
+
+                    <!-- Product 2 -->
+                    <div class="product-card" data-category="clothing" data-price="89">
+                        <div class="product-image" style="background: linear-gradient(135deg, #DC2626, #EF4444);"></div>
+                        <div class="product-info">
+                            <h3 class="product-title">运动T恤</h3>
+                            <p class="product-description">透气面料，适合运动健身穿着</p>
+                            <div class="product-price">¥89.00</div>
+                            <button class="btn btn-primary" style="width: 100%;" onclick="addToCart('运动T恤', 89)">加入购物车</button>
+                        </div>
+                    </div>
+
+                    <!-- Product 3 -->
+                    <div class="product-card" data-category="home" data-price="1299">
+                        <div class="product-image" style="background: linear-gradient(135deg, #6B7280, #9CA3AF);"></div>
+                        <div class="product-info">
+                            <h3 class="product-title">智能台灯</h3>
+                            <p class="product-description">护眼LED光源，多档调光，手机APP控制</p>
+                            <div class="product-price">¥1,299.00</div>
+                            <button class="btn btn-primary" style="width: 100%;" onclick="addToCart('智能台灯', 1299)">加入购物车</button>
+                        </div>
+                    </div>
+
+                    <!-- Product 4 -->
+                    <div class="product-card" data-category="books" data-price="45">
+                        <div class="product-image" style="background: linear-gradient(135deg, #059669, #10B981);"></div>
+                        <div class="product-info">
+                            <h3 class="product-title">编程入门指南</h3>
+                            <p class="product-description">零基础学习编程，图文并茂，通俗易懂</p>
+                            <div class="product-price">¥45.00</div>
+                            <button class="btn btn-primary" style="width: 100%;" onclick="addToCart('编程入门指南', 45)">加入购物车</button>
+                        </div>
+                    </div>
+
+                    <!-- Product 5 -->
+                    <div class="product-card" data-category="sports" data-price="199">
+                        <div class="product-image" style="background: linear-gradient(135deg, #7C3AED, #A855F7);"></div>
+                        <div class="product-info">
+                            <h3 class="product-title">瑜伽垫</h3>
+                            <p class="product-description">防滑材质，加厚设计，舒适缓冲</p>
+                            <div class="product-price">¥199.00</div>
+                            <button class="btn btn-primary" style="width: 100%;" onclick="addToCart('瑜伽垫', 199)">加入购物车</button>
+                        </div>
+                    </div>
+
+                    <!-- Product 6 -->
+                    <div class="product-card" data-category="electronics" data-price="3999">
+                        <div class="product-image" style="background: linear-gradient(135deg, #0891B2, #06B6D4);"></div>
+                        <div class="product-info">
+                            <h3 class="product-title">平板电脑</h3>
+                            <p class="product-description">高清屏幕，强劲性能，轻薄便携</p>
+                            <div class="product-price">¥3,999.00</div>
+                            <button class="btn btn-primary" style="width: 100%;" onclick="addToCart('平板电脑', 3999)">加入购物车</button>
+                        </div>
+                    </div>
+
+                    <!-- Product 7 -->
+                    <div class="product-card" data-category="clothing" data-price="159">
+                        <div class="product-image" style="background: linear-gradient(135deg, #EA580C, #F97316);"></div>
+                        <div class="product-info">
+                            <h3 class="product-title">休闲牛仔裤</h3>
+                            <p class="product-description">经典版型，舒适面料，百搭单品</p>
+                            <div class="product-price">¥159.00</div>
+                            <button class="btn btn-primary" style="width: 100%;" onclick="addToCart('休闲牛仔裤', 159)">加入购物车</button>
+                        </div>
+                    </div>
+
+                    <!-- Product 8 -->
+                    <div class="product-card" data-category="home" data-price="899">
+                        <div class="product-image" style="background: linear-gradient(135deg, #B91C1C, #DC2626);"></div>
+                        <div class="product-info">
+                            <h3 class="product-title">咖啡机</h3>
+                            <p class="product-description">一键制作多种咖啡，小巧便携</p>
+                            <div class="product-price">¥899.00</div>
+                            <button class="btn btn-primary" style="width: 100%;" onclick="addToCart('咖啡机', 899)">加入购物车</button>
+                        </div>
+                    </div>
+
+                    <!-- Product 9 -->
+                    <div class="product-card" data-category="books" data-price="68">
+                        <div class="product-image" style="background: linear-gradient(135deg, #1E293B, #475569);"></div>
+                        <div class="product-info">
+                            <h3 class="product-title">摄影艺术</h3>
+                            <p class="product-description">专业摄影技巧，构图与用光详解</p>
+                            <div class="product-price">¥68.00</div>
+                            <button class="btn btn-primary" style="width: 100%;" onclick="addToCart('摄影艺术', 68)">加入购物车</button>
+                        </div>
+                    </div>
+
+                    <!-- Product 10 -->
+                    <div class="product-card" data-category="sports" data-price="299">
+                        <div class="product-image" style="background: linear-gradient(135deg, #0F766E, #14B8A6);"></div>
+                        <div class="product-info">
+                            <h3 class="product-title">运动手环</h3>
+                            <p class="product-description">心率监测，运动记录，睡眠分析</p>
+                            <div class="product-price">¥299.00</div>
+                            <button class="btn btn-primary" style="width: 100%;" onclick="addToCart('运动手环', 299)">加入购物车</button>
+                        </div>
+                    </div>
+
+                    <!-- Product 11 -->
+                    <div class="product-card" data-category="electronics" data-price="1899">
+                        <div class="product-image" style="background: linear-gradient(135deg, #4338CA, #6366F1);"></div>
+                        <div class="product-info">
+                            <h3 class="product-title">机械键盘</h3>
+                            <p class="product-description">青轴手感，RGB背光，专业游戏</p>
+                            <div class="product-price">¥1,899.00</div>
+                            <button class="btn btn-primary" style="width: 100%;" onclick="addToCart('机械键盘', 1899)">加入购物车</button>
+                        </div>
+                    </div>
+
+                    <!-- Product 12 -->
+                    <div class="product-card" data-category="clothing" data-price="259">
+                        <div class="product-image" style="background: linear-gradient(135deg, #BE185D, #EC4899);"></div>
+                        <div class="product-info">
+                            <h3 class="product-title">羽绒服</h3>
+                            <p class="product-description">保暖轻盈，防风防水，时尚设计</p>
+                            <div class="product-price">¥259.00</div>
+                            <button class="btn btn-primary" style="width: 100%;" onclick="addToCart('羽绒服', 259)">加入购物车</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- No Results Message -->
+                <div id="noResults" class="hidden" style="text-align: center; padding: 60px 0;">
+                    <div style="width: 80px; height: 80px; margin: 0 auto 24px; background-color: var(--porcelain); border-radius: 50%; display: flex; align-items: center; justify-content: center;">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <circle cx="20" cy="20" r="18" stroke="#9CA3AF" stroke-width="2"/>
+                            <path d="M15 20H25" stroke="#9CA3AF" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-heading-3" style="margin-bottom: 8px;">未找到相关商品</h3>
+                    <p class="text-regular" style="margin-bottom: 24px;">请尝试其他关键词或调整筛选条件</p>
+                    <button class="btn btn-secondary" onclick="clearFilters()">清除筛选条件</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-text">© 2024 E-Commerce Platform. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        let currentFilters = {
+            category: '',
+            priceRange: '',
+            sort: 'relevance'
+        };
+
+        function performSearch() {
+            const searchTerm = document.getElementById('searchInput').value.trim();
+            if (!searchTerm) {
+                alert('请输入搜索关键词');
+                return;
+            }
+
+            document.getElementById('searchTerm').textContent = `搜索: "${searchTerm}"`;
+            filterAndDisplayProducts(searchTerm);
+        }
+
+        function applyFilters() {
+            const selects = document.querySelectorAll('.search-filters select');
+            selects.forEach(select => {
+                const filterType = select.getAttribute('onchange').match(/applyFilters\(\)/) ? 'sort' :
+                                 select.options[select.selectedIndex].text.includes('分类') ? 'category' : 'priceRange';
+                currentFilters[filterType] = select.value;
+            });
+
+            filterAndDisplayProducts();
+        }
+
+        function filterAndDisplayProducts(searchTerm = '') {
+            const products = document.querySelectorAll('.product-card');
+            let visibleCount = 0;
+
+            products.forEach(product => {
+                let shouldShow = true;
+
+                // Search filter
+                if (searchTerm) {
+                    const title = product.querySelector('.product-title').textContent.toLowerCase();
+                    const description = product.querySelector('.product-description').textContent.toLowerCase();
+                    shouldShow = title.includes(searchTerm.toLowerCase()) ||
+                                description.includes(searchTerm.toLowerCase());
+                }
+
+                // Category filter
+                if (shouldShow && currentFilters.category) {
+                    shouldShow = product.dataset.category === currentFilters.category;
+                }
+
+                // Price filter
+                if (shouldShow && currentFilters.priceRange) {
+                    const price = parseInt(product.dataset.price);
+                    const [min, max] = currentFilters.priceRange.split('-').map(p => p === '+' ? Infinity : parseInt(p));
+                    shouldShow = price >= min && price <= max;
+                }
+
+                // Show/hide product
+                if (shouldShow) {
+                    product.style.display = 'block';
+                    visibleCount++;
+                } else {
+                    product.style.display = 'none';
+                }
+            });
+
+            // Sort products
+            if (currentFilters.sort && currentFilters.sort !== 'relevance') {
+                sortProducts(currentFilters.sort);
+            }
+
+            // Update results count
+            document.getElementById('resultCount').textContent = visibleCount;
+
+            // Show/hide no results message
+            document.getElementById('productGrid').style.display = visibleCount > 0 ? 'grid' : 'none';
+            document.getElementById('noResults').style.display = visibleCount > 0 ? 'none' : 'block';
+        }
+
+        function sortProducts(sortBy) {
+            const grid = document.getElementById('productGrid');
+            const products = Array.from(grid.querySelectorAll('.product-card'));
+
+            products.sort((a, b) => {
+                const priceA = parseInt(a.dataset.price);
+                const priceB = parseInt(b.dataset.price);
+
+                switch (sortBy) {
+                    case 'price-low':
+                        return priceA - priceB;
+                    case 'price-high':
+                        return priceB - priceA;
+                    case 'newest':
+                        return Math.random() - 0.5; // Random sort for demo
+                    case 'bestseller':
+                        return Math.random() - 0.5; // Random sort for demo
+                    default:
+                        return 0;
+                }
+            });
+
+            // Re-append sorted products
+            products.forEach(product => grid.appendChild(product));
+        }
+
+        function clearFilters() {
+            // Reset filters
+            currentFilters = {
+                category: '',
+                priceRange: '',
+                sort: 'relevance'
+            };
+
+            // Reset select elements
+            document.querySelectorAll('.search-filters select').forEach(select => {
+                select.selectedIndex = 0;
+            });
+
+            // Clear search input
+            document.getElementById('searchInput').value = '';
+            document.getElementById('searchTerm').textContent = '';
+
+            // Show all products
+            document.querySelectorAll('.product-card').forEach(product => {
+                product.style.display = 'block';
+            });
+
+            // Update results count
+            document.getElementById('resultCount').textContent = document.querySelectorAll('.product-card').length;
+
+            // Hide no results message
+            document.getElementById('productGrid').style.display = 'grid';
+            document.getElementById('noResults').style.display = 'none';
+        }
+
+        function addToCart(productName, price) {
+            // Get current cart from localStorage
+            let cart = JSON.parse(localStorage.getItem('cart') || '[]');
+
+            // Add product to cart
+            cart.push({
+                name: productName,
+                price: price,
+                quantity: 1,
+                id: Date.now()
+            });
+
+            // Save cart to localStorage
+            localStorage.setItem('cart', JSON.stringify(cart));
+
+            // Show success message
+            const message = document.createElement('div');
+            message.className = 'success-message';
+            message.textContent = `${productName} 已添加到购物车`;
+            message.style.position = 'fixed';
+            message.style.top = '20px';
+            message.style.right = '20px';
+            message.style.zIndex = '1000';
+            document.body.appendChild(message);
+
+            // Remove message after 3 seconds
+            setTimeout(() => {
+                message.remove();
+            }, 3000);
+
+            console.log('Added to cart:', productName, price);
+        }
+
+        // Search on Enter key
+        document.getElementById('searchInput').addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                performSearch();
+            }
+        });
+
+        // Initialize page
+        document.addEventListener('DOMContentLoaded', function() {
+            document.getElementById('resultCount').textContent = document.querySelectorAll('.product-card').length;
+        });
+    </script>
+</body>
+>>>>>>> 7c980f3da029f3c6d0e2ad4458254312dbeaeda7
+</html>
